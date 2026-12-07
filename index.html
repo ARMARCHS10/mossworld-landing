@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SFERA: Núcleo de Luz — Reactiva la red de energía</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= SECCIÓN PRINCIPAL (HERO) ================= -->
+  <div class="hero" id="top">
+    <!-- Capa de fondo en blanco (lista para que pongas tu imagen del juego) -->
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <!-- Barra de navegación -->
+    <header class="navbar">
+      <a href="#top" class="brand" aria-label="Sfera: Núcleo de Luz inicio">
+        <span class="brand-orb" aria-hidden="true"></span>
+        <span class="brand-text">SFERA</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#juego" class="nav-link is-active">Juego</a>
+        <a href="#mecanicas" class="nav-link">Mecánicas</a>
+        <a href="#ficha" class="nav-link">Ficha</a>
+      </nav>
+
+      <span class="year-badge">2026</span>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="hero-content" id="juego">
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        <span>Plataformas 3D &bull; Físicas &bull; Puzzle-Platformer</span>
+      </div>
+
+      <div class="headline-wrapper">
+        <h1 class="hero-title">
+          Sfera:<br />
+          <span class="title-accent">Núcleo de Luz.</span>
+        </h1>
+        <!-- Orbe luminoso decorativo (Lux) -->
+        <span class="title-orb" aria-hidden="true"></span>
+      </div>
+
+      <p class="hero-subtitle">
+        Controla a <strong>Lux</strong>, una esfera de energía pura en un mundo industrial a oscuras.
+        Mantén el equilibrio en circuitos suspendidos, recolecta orbes luminosos y reactiva las torres de energía.
+      </p>
+
+      <div class="hero-actions">
+        <a
+          href="descargas/Sfera-Nucleo-de-Luz.zip"
+          download="Sfera-Nucleo-de-Luz.zip"
+          class="btn-download"
+          id="downloadBtn"
+        >
+          <span>Descargar Juego (.ZIP)</span>
+          <span class="btn-arrow" aria-hidden="true">↓</span>
+        </a>
+        <a href="#mecanicas" class="btn-secondary">Ver mecánicas</a>
+      </div>
+    </main>
+  </div>
+
+  <!-- ================= SECCIÓN: HISTORIA Y MECÁNICAS ================= -->
+  <section class="section" id="mecanicas">
+    <div class="section-header">
+      <span class="section-tag">Jugabilidad &amp; Ambientación</span>
+      <h2 class="section-title">Precisión, inercia y luz en cada plataforma.</h2>
+      <p class="section-desc">
+        Sin enemigos tradicionales: el verdadero desafío es dominar el peso, la gravedad y el impulso
+        de Lux sobre pasarelas estrechas y rampas mecánicas suspendidas en el vacío.
+      </p>
+    </div>
+
+    <div class="cards-grid">
+      <article class="card">
+        <div class="card-icon"></div>
+        <h3>Movimiento Físico</h3>
+        <p>
+          Desplazamiento omnidireccional basado en fuerzas e inercia para acelerar, frenar y controlar el peso en rampas curvas.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon"></div>
+        <h3>Salto e Impulso</h3>
+        <p>
+          Impulso vertical preciso para cruzar brechas entre plataformas suspendidas, subir desniveles y sortear bloques físicos.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon"></div>
+        <h3>Orbes y Torres</h3>
+        <p>
+          Absorbe los orbes de energía dispersos por el escenario para encender la torre transmisora y completar cada nivel.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= SECCIÓN: FICHA DEL VIDEOJUEGO ================= -->
+  <section class="section section-specs" id="ficha">
+    <div class="specs-box">
+      <div class="specs-intro">
+        <span class="section-tag">Detalles del Proyecto</span>
+        <h2 class="section-title">Guía visual sin tutoriales invasivos.</h2>
+        <p>
+          Estética minimalista <em>Low Poly</em> en tonos neutros e industriales donde la iluminación emisiva
+          amarilla de Lux y los objetivos guían tu camino de forma intuitiva.
+        </p>
+      </div>
+
+      <dl class="specs-list">
+        <div class="spec-item">
+          <dt>Protagonista</dt>
+          <dd>Lux (Esfera de energía pura con brillo dorado)</dd>
+        </div>
+        <div class="spec-item">
+          <dt>Género y Formato</dt>
+          <dd>Plataformas 3D en tercera persona / Habilidad</dd>
+        </div>
+        <div class="spec-item">
+          <dt>Público Objetivo</dt>
+          <dd>+10 años (E for Everyone) &bull; Dificultad progresiva</dd>
+        </div>
+        <div class="spec-item">
+          <dt>Inspiración</dt>
+          <dd>Marble Madness, Super Monkey Ball y Ballance</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>Sfera: Núcleo de Luz &mdash; 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
