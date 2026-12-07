@@ -1,6 +1,5 @@
 :root {
-  /* Fondo en blanco por ahora; cuando tengas tu imagen, cambia a: url('img/fondo.jpg') */
-  --hero-bg-image: none;
+  --hero-bg-image: url("img/portada.png");
   --hero-bg-color: #ffffff;
 
   --ink-dark: #1d2124;
