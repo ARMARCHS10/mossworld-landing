@@ -8,18 +8,22 @@ navLinks.forEach((link) => {
   });
 });
 
-// Feedback visual al descargar el archivo ZIP
-const downloadBtn = document.getElementById("downloadBtn");
+// Feedback visual en botones de descarga
+function attachDownloadFeedback(buttonId, loadingText) {
+  const btn = document.getElementById(buttonId);
+  if (!btn) return;
 
-if (downloadBtn) {
-  downloadBtn.addEventListener("click", () => {
-    const label = downloadBtn.querySelector("span");
+  btn.addEventListener("click", () => {
+    const label = btn.querySelector("span");
     const originalText = label.textContent;
-
-    label.textContent = "Descargando Sfera...";
+    label.textContent = loadingText;
 
     setTimeout(() => {
       label.textContent = originalText;
-    }, 2500);
+    }, 2400);
   });
 }
+
+attachDownloadFeedback("downloadZipBtn", "Descargando ZIP...");
+attachDownloadFeedback("cardZipBtn", "Descargando ZIP...");
+attachDownloadFeedback("downloadGddBtn", "Descargando PDF...");

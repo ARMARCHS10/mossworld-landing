@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SFERA: Núcleo de Luz — Reactiva la red de energía</title>
+  <title>SFERA: Núcleo de Luz — Presentación Oficial</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,8 +28,8 @@
       </a>
 
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#juego" class="nav-link is-active">Juego</a>
-        <a href="#mecanicas" class="nav-link">Mecánicas</a>
+        <a href="#descargas" class="nav-link is-active">Descargar</a>
+        <a href="#trailer" class="nav-link">Tráiler</a>
         <a href="#ficha" class="nav-link">Ficha</a>
       </nav>
 
@@ -37,7 +37,7 @@
     </header>
 
     <!-- Contenido principal -->
-    <main class="hero-content" id="juego">
+    <main class="hero-content">
       <div class="eyebrow">
         <span class="eyebrow-dot"></span>
         <span>Plataformas 3D &bull; Físicas &bull; Puzzle-Platformer</span>
@@ -48,7 +48,6 @@
           Sfera:<br />
           <span class="title-accent">Núcleo de Luz.</span>
         </h1>
-        <!-- Orbe luminoso decorativo (Lux) -->
         <span class="title-orb" aria-hidden="true"></span>
       </div>
 
@@ -57,83 +56,130 @@
         Mantén el equilibrio en circuitos suspendidos, recolecta orbes luminosos y reactiva las torres de energía.
       </p>
 
+      <!-- Botones principales de descarga -->
       <div class="hero-actions">
         <a
-          href="descargas/Sfera-Nucleo-de-Luz.zip"
-          download="Sfera-Nucleo-de-Luz.zip"
-          class="btn-download"
-          id="downloadBtn"
+          href="descargas/PROYECTOFINAL.zip"
+          download="PROYECTOFINAL.zip"
+          class="btn-primary"
+          id="downloadZipBtn"
         >
           <span>Descargar Juego (.ZIP)</span>
           <span class="btn-arrow" aria-hidden="true">↓</span>
         </a>
-        <a href="#mecanicas" class="btn-secondary">Ver mecánicas</a>
+
+        <a
+          href="descargas/GDD-Sfera-Nucleo-de-Luz.pdf"
+          download="GDD-Sfera-Nucleo-de-Luz.pdf"
+          class="btn-secondary"
+          id="downloadGddBtn"
+        >
+          <span>Descargar GDD (.PDF)</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+
+        <a href="#trailer" class="btn-secondary">Ver tráiler</a>
       </div>
     </main>
   </div>
 
-  <!-- ================= SECCIÓN: HISTORIA Y MECÁNICAS ================= -->
-  <section class="section" id="mecanicas">
+  <!-- ================= ENTREGABLE: VIDEO TRÁILER INCRUSTADO ================= -->
+  <section class="section" id="trailer">
     <div class="section-header">
-      <span class="section-tag">Jugabilidad &amp; Ambientación</span>
-      <h2 class="section-title">Precisión, inercia y luz en cada plataforma.</h2>
+      <span class="section-tag">Tráiler Oficial</span>
+      <h2 class="section-title">Mira Sfera: Núcleo de Luz en acción.</h2>
       <p class="section-desc">
-        Sin enemigos tradicionales: el verdadero desafío es dominar el peso, la gravedad y el impulso
-        de Lux sobre pasarelas estrechas y rampas mecánicas suspendidas en el vacío.
+        Un vistazo a las plataformas suspendidas, las físicas de rodado e inercia de Lux y la reactivación de las torres de energía.
       </p>
     </div>
 
-    <div class="cards-grid">
-      <article class="card">
-        <div class="card-icon"></div>
-        <h3>Movimiento Físico</h3>
+    <div class="media-frame video-frame">
+      <video controls preload="metadata">
+        <source src="descargas/VIDEOTRAILER.mp4" type="video/mp4" />
+        Tu navegador no soporta la reproducción de video.
+      </video>
+    </div>
+  </section>
+
+  <!-- ================= ENTREGABLES: DESCARGA ZIP Y GDD PDF ================= -->
+  <section class="section" id="descargas">
+    <div class="section-header">
+      <span class="section-tag">Entregables</span>
+      <h2 class="section-title">Paquete del Juego y Documentación.</h2>
+      <p class="section-desc">
+        Descarga el archivo comprimido con el juego y revisa el Game Design Document en formato PDF.
+      </p>
+    </div>
+
+    <div class="downloads-grid">
+      <article class="download-card">
+        <div class="card-badge">Paquete del Juego &bull; ZIP</div>
+        <h3>Descargar Juego (PROYECTOFINAL.zip)</h3>
         <p>
-          Desplazamiento omnidireccional basado en fuerzas e inercia para acelerar, frenar y controlar el peso en rampas curvas.
+          Descarga el archivo comprimido con el juego para descomprimir y jugar en tu equipo.
         </p>
+        <a
+          href="descargas/PROYECTOFINAL.zip"
+          download="PROYECTOFINAL.zip"
+          class="btn-primary"
+          id="cardZipBtn"
+        >
+          <span>Descargar .ZIP</span>
+          <span aria-hidden="true">↓</span>
+        </a>
       </article>
 
-      <article class="card">
-        <div class="card-icon"></div>
-        <h3>Salto e Impulso</h3>
+      <article class="download-card">
+        <div class="card-badge">Documentación &bull; PDF</div>
+        <h3>Game Design Document (GDD)</h3>
         <p>
-          Impulso vertical preciso para cruzar brechas entre plataformas suspendidas, subir desniveles y sortear bloques físicos.
+          Consulta o descarga el documento oficial con el concepto, mecánicas de físicas, diseño de niveles, estilo visual Low Poly y audio.
         </p>
-      </article>
-
-      <article class="card">
-        <div class="card-icon"></div>
-        <h3>Orbes y Torres</h3>
-        <p>
-          Absorbe los orbes de energía dispersos por el escenario para encender la torre transmisora y completar cada nivel.
-        </p>
+        <div class="card-btn-group">
+          <a
+            href="descargas/GDD-Sfera-Nucleo-de-Luz.pdf"
+            download="GDD-Sfera-Nucleo-de-Luz.pdf"
+            class="btn-primary"
+          >
+            <span>Descargar GDD (.PDF)</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <a
+            href="descargas/GDD-Sfera-Nucleo-de-Luz.pdf"
+            target="_blank"
+            rel="noopener"
+            class="btn-outline"
+          >
+            Ver PDF
+          </a>
+        </div>
       </article>
     </div>
   </section>
 
-  <!-- ================= SECCIÓN: FICHA DEL VIDEOJUEGO ================= -->
-  <section class="section section-specs" id="ficha">
+  <!-- ================= FICHA RESUMEN DEL JUEGO ================= -->
+  <section class="section" id="ficha">
     <div class="specs-box">
       <div class="specs-intro">
-        <span class="section-tag">Detalles del Proyecto</span>
-        <h2 class="section-title">Guía visual sin tutoriales invasivos.</h2>
+        <span class="section-tag">Ficha Técnica</span>
+        <h2 class="section-title">Guía visual mediante iluminación.</h2>
         <p>
-          Estética minimalista <em>Low Poly</em> en tonos neutros e industriales donde la iluminación emisiva
-          amarilla de Lux y los objetivos guían tu camino de forma intuitiva.
+          Estética minimalista <em>Low Poly</em> en tonos neutros e industriales donde la luz emisiva dorada de Lux y los orbes guían intuitivamente al jugador sin tutoriales invasivos.
         </p>
       </div>
 
       <dl class="specs-list">
         <div class="spec-item">
           <dt>Protagonista</dt>
-          <dd>Lux (Esfera de energía pura con brillo dorado)</dd>
+          <dd>Lux (Esfera de energía pura con brillo amarillo/dorado)</dd>
         </div>
         <div class="spec-item">
-          <dt>Género y Formato</dt>
-          <dd>Plataformas 3D en tercera persona / Habilidad</dd>
+          <dt>Mecánicas Principales</dt>
+          <dd>Rodado omnidireccional por fuerzas e inercia, salto, recolección de orbes y activación de torres</dd>
         </div>
         <div class="spec-item">
-          <dt>Público Objetivo</dt>
-          <dd>+10 años (E for Everyone) &bull; Dificultad progresiva</dd>
+          <dt>Género y Público</dt>
+          <dd>Plataformas 3D / Puzzle-Platformer &bull; +10 años (E for Everyone)</dd>
         </div>
         <div class="spec-item">
           <dt>Inspiración</dt>
@@ -144,7 +190,7 @@
   </section>
 
   <footer class="footer">
-    <span>Sfera: Núcleo de Luz &mdash; 2026</span>
+    <span>Sfera: Núcleo de Luz &mdash; Presentación Oficial 2026</span>
   </footer>
 
   <script src="script.js"></script>
